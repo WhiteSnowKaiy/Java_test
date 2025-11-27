@@ -1,0 +1,60 @@
+# Zadání
+## Požadavky - Programování
+- Vlastní menu pro ůkoly - 4 body
+- Čistý/Přehledný kod - 2 body
+## Teoretické otázky
+1.
+Q: Vysvětli co jsou lambdy
+A: Lambda implementuje abstraktní metodu funkcionálního rozhraní a 
+dovolí nám předávat kód jako argument metodě, nebo ho uložit do proměnné. 
+Body: 2
+
+2.
+Q: Vysvětli proč jsou lambdy lepší než jiné alternativy (nebo proč jsou naopak horší).
+A: Lambdy nám dovolují zkrátit a zjednodušit kód tak aby byl čitelnější. 
+Alternativa je pak static metoda, nebo classka s metodou.
+Body: 3
+
+3.
+Q: Na co se používá BiPredicate<>?
+A: BiPredicate vezme 2 vstupy libovolného typu a vrátí nám true nebo false dle našich podmínek
+Body: 2
+
+4.
+Q: Napiš krátkou haiku o programování za bod navíc
+A: Haiku
+Body: 1
+
+## Praktické ůkoly
+1.
+Q: Vytvoř si funkční rozhraní s metodou addWords která spojí 2 slova a v mainu tuto funkci zavolej aspoň 2x 
+Řešení: Ukol1, metodaProUkol1
+Body: 2
+
+2.
+Q: Vytvoř si seznam s několika hodnotama dle libosti a vypiš ho pomocí for loopu, lambdy a method refference (existuje i jiný způsob? Pokud ano, napiš jaký).
+Bonusové body: +1 bod za každý způsob navíc
+Řešení: metodaProUkol2
+Body: 3+bonus
+
+3.
+Q: Pomocí BiPredicate porovnej 2 inty a pomocí Predicate zjisti zda je i menší než 0. Tyto výsledky pak porovnej vůči sobě. (vše za pomocí BiPredicate a Predicate)
+Řešení: metodaProUkol3
+Body: 2
+
+4.
+Q: Splň ůkol 3 znovu, ale bez použití Predicate a BiPredicate
+Řešení: metodaProUkol4
+Body: 2
+
+Max body: 22 + bonus
+
+Známky: 
+1: 22-20
+2: 19-16
+3: 15-11
+4: 10-7
+5: 6>
+ 
+Čas: 30 Minut
+Pokud má žák více než 22 bodů, za 3 body extra dostane malou jedničku a za 1-2 dostane bodík (nebo čokoládku)
